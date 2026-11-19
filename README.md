@@ -108,3 +108,7 @@ Limpiar binarios y artefactos generados:
 ```bash
 make clean
 ```
+
+## Contacto
+
+Martín René Vilugrón - mrvilugron@unrn.edu.ar - Ingeniería en Computación UNRN Andina
